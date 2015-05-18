@@ -16,3 +16,4 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools
 * ionic platform add android
 * Download and install genymotion (create account) - for faster android emulatrors
 * run ```android```
+* Enable sdks and stuff
