@@ -12,7 +12,8 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools
 
 
 ***
-
+* sudo npm install -g cordova ionic
+* cd neura-ionic
 * npm install
 * ionic plugin add ../cordova-somtehing 
 * ionic platform add android
