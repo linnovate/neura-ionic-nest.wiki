@@ -15,3 +15,4 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools
 * ionic plugin add ../cordova-somtehing 
 * ionic platform add android
 * Download and install genymotion (create account) - for faster android emulatrors
+* run ```android```
