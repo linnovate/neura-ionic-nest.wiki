@@ -1,12 +1,15 @@
 ### Prerequisites
-* android sdk (make sure ANDROID_HOME is set)
+*  ionic
+*  node
+*  android sdk (make sure ANDROID_HOME is set)
 ``` 
 export ANDROID_HOME=/Users/ehud/Development/android-sdk
 export PATH=$PATH:$ANDROID_HOME/tools
 export PATH=$PATH:$ANDROID_HOME/platform-tools
 ```
-* ionic
-* node
+
+
+***
 
 * npm install
 * ionic plugin add ../cordova-somtehing 
